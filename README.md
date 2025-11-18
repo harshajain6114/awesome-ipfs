@@ -31,6 +31,7 @@ Check out the list of [IPFS implementations](https://docs.ipfs.tech/concepts/ipf
 - [brig](https://github.com/sahib/brig) - File synchronization with git like interface and FUSE filesystem.
 - [Diffuse](https://github.com/icidasset/diffuse) - Play music from your IPFS node, or any other cloud/distributed storage service you use.
 - [Durin](https://durin.site/) - Mobile app for accessing and uploading content on the IPFS network.
+- [GitProof](https://github.com/harshajain6114/GitProof) - AES-encrypted backups of GitHub repositories with permanent content addressing and retrieval links.
 - [Hardbin](https://github.com/jes/hardbin) - Hardbin is an encrypted pastebin, with the decryption key passed in the URL fragment
 - [hyprspace](https://github.com/hyprspace/hyprspace) - A Lightweight VPN Built on top of IPFS + Libp2p for Truly Distributed Networks.
 - [InterPlanetary Wayback](https://github.com/oduwsdl/ipwb) - Web Archive (WARC) indexing and replay using IPFS.
